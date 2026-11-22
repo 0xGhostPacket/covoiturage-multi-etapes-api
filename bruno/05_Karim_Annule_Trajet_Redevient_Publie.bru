@@ -1,0 +1,15 @@
+meta {
+  name: 05 - Karim annule 3 jours avant (204 - Trajet Redevient PUBLIE)
+  type: http
+  seq: 5
+}
+
+delete {
+  url: {{baseUrl}}/api/v1/reservations/2?passagerId=2
+  body: none
+  auth: none
+}
+
+params:query {
+  passagerId: 2
+}

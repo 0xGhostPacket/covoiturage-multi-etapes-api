@@ -1,0 +1,21 @@
+meta {
+  name: 03 - Karim reserve 2 places (201 - Trajet COMPLET)
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/api/v1/reservations
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "passagerId": 2,
+    "trajetId": 1,
+    "pointMonteeId": 2,
+    "pointDescenteId": 4,
+    "nombrePlaces": 2
+  }
+}

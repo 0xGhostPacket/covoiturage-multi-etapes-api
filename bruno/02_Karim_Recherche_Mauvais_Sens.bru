@@ -1,0 +1,17 @@
+meta {
+  name: 02 - Karim recherche Settat - Casablanca Mauvais Sens (200 Empty)
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/api/v1/trajets/search?depart=Settat&arrivee=Casablanca&date=2026-11-25
+  body: none
+  auth: none
+}
+
+params:query {
+  depart: Settat
+  arrivee: Casablanca
+  date: 2026-11-25
+}

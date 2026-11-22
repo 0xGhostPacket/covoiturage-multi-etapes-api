@@ -1,0 +1,21 @@
+meta {
+  name: 01 - Salma reserve 1 place Settat - Marrakech (201)
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/api/v1/reservations
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "passagerId": 1,
+    "trajetId": 1,
+    "pointMonteeId": 3,
+    "pointDescenteId": 4,
+    "nombrePlaces": 1
+  }
+}

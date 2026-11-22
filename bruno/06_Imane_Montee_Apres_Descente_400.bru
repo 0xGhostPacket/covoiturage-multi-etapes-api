@@ -1,0 +1,21 @@
+meta {
+  name: 06 - Imane reserve montee apres descente (400 Bad Request)
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{baseUrl}}/api/v1/reservations
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "passagerId": 2,
+    "trajetId": 1,
+    "pointMonteeId": 4,
+    "pointDescenteId": 3,
+    "nombrePlaces": 1
+  }
+}

@@ -1,0 +1,21 @@
+meta {
+  name: 04 - Imane reserve sur Trajet COMPLET (409 Conflict)
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{baseUrl}}/api/v1/reservations
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "passagerId": 3,
+    "trajetId": 1,
+    "pointMonteeId": 1,
+    "pointDescenteId": 4,
+    "nombrePlaces": 1
+  }
+}

@@ -1,0 +1,34 @@
+meta {
+  name: 08 - Hamid publie avec vehicule d'un autre (403 Forbidden)
+  type: http
+  seq: 8
+}
+
+post {
+  url: {{baseUrl}}/api/v1/trajets
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "conducteurId": 1,
+    "vehiculeId": 2,
+    "dateDepart": "2026-12-01T10:00:00",
+    "placesProposees": 3,
+    "pointsArret": [
+      {
+        "ville": "Rabat",
+        "ordre": 0,
+        "heurePassage": "10:00:00",
+        "prixDepuisDepart": 0
+      },
+      {
+        "ville": "Casablanca",
+        "ordre": 1,
+        "heurePassage": "11:00:00",
+        "prixDepuisDepart": 30
+      }
+    ]
+  }
+}
