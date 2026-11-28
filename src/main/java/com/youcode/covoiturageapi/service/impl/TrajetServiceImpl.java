@@ -218,3 +218,5 @@ public class TrajetServiceImpl implements TrajetService {
         return trajets.map(trajetMapper::toResponseDto);
     }
 }
+
+

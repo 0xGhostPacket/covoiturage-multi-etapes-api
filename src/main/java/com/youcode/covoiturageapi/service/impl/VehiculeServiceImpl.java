@@ -27,6 +27,7 @@ public class VehiculeServiceImpl implements VehiculeService {
     private final VehiculeRepository vehiculeRepository;
     private final VehiculeMapper vehiculeMapper;
     private final ConducteurRepository conducteurRepository;
+    private final com.youcode.covoiturageapi.repository.TrajetRepository trajetRepository;
 
     @Override
     public VehiculeResponseDto create(VehiculeRequestDto requestDto) {
@@ -89,6 +90,10 @@ public class VehiculeServiceImpl implements VehiculeService {
     public void delete(Long id) {
         Vehicule vehicule = vehiculeRepository.findById(id)
                 .orElseThrow(() -> new ResourceNotFoundException("Véhicule introuvable avec l'id : " + id));
+
+        if (trajetRepository.existsByVehiculeId(id)) {
+            throw new BusinessRuleException("Impossible de supprimer ce vehicule car il est associe a un ou plusieurs trajets");
+        }
 
         vehiculeRepository.delete(vehicule);
         log.info("Véhicule supprimé avec succès : ID={}", id);

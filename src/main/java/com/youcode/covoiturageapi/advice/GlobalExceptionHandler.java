@@ -119,7 +119,7 @@ public class GlobalExceptionHandler {
 
         ProblemDetail problem = ProblemDetail.forStatusAndDetail(
                 HttpStatus.INTERNAL_SERVER_ERROR,
-                "Une erreur interne inattendue est survenue"
+                ex.getMessage() != null ? ex.getMessage() : "Une erreur interne inattendue est survenue"
         );
 
         problem.setTitle("Erreur interne.");

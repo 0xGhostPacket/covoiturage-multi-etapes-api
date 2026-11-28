@@ -1,5 +1,6 @@
 package com.youcode.covoiturageapi.repository;
 
+import com.youcode.covoiturageapi.entity.Conducteur;
 import com.youcode.covoiturageapi.entity.Trajet;
 import com.youcode.covoiturageapi.enums.StatutTrajet;
 import org.springframework.data.domain.Page;
@@ -9,6 +10,7 @@ import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
 
 import java.time.LocalDateTime;
+import java.util.List;
 import java.util.Optional;
 
 public interface TrajetRepository extends JpaRepository<Trajet, Long> {

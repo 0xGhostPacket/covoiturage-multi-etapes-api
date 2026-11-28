@@ -2,6 +2,8 @@ package com.youcode.covoiturageapi.service;
 
 import com.youcode.covoiturageapi.dto.ReservationRequestDto;
 import com.youcode.covoiturageapi.dto.ReservationResponseDto;
+import com.youcode.covoiturageapi.dto.TrajetResponseDto;
+import com.youcode.covoiturageapi.entity.Trajet;
 
 import java.util.List;
 
@@ -17,4 +19,5 @@ public interface ReservationService {
 
     // 4. Passenger cancels booking (Scenarios 5, 10)
     void cancel(Long id, Long passagerId);
+
 }

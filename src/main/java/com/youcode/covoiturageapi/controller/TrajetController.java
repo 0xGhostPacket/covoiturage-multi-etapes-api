@@ -2,6 +2,7 @@ package com.youcode.covoiturageapi.controller;
 
 import com.youcode.covoiturageapi.dto.TrajetRequestDto;
 import com.youcode.covoiturageapi.dto.TrajetResponseDto;
+import com.youcode.covoiturageapi.repository.TrajetRepository;
 import com.youcode.covoiturageapi.service.TrajetService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;

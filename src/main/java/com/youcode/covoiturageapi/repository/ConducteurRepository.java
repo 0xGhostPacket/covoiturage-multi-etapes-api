@@ -19,5 +19,7 @@ public interface ConducteurRepository extends JpaRepository<Conducteur,Long> {
     boolean existsByNumeroPermisAndIdNot(String numeroPermis, Long id);
 
     // search by name or email
+    // unique beans ?
+    //
     List<Conducteur> findByNomContainingIgnoreCaseOrEmailContainingIgnoreCase(String nom, String email);
 }
