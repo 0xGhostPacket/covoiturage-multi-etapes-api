@@ -76,7 +76,7 @@ pipeline {
         }
 
         failure {
-            echo 'CI pipeline failed. Check the stage logs.'
+            echo 'CI pipeline failed. Check the stage logs. !!!'
         }
     }
 }
